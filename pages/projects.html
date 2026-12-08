@@ -1,0 +1,167 @@
+<article class="projects" data-page="projects">
+
+        <header>
+          <h2 class="h2 article-title">Projects</h2>
+        </header>
+
+       <section class="projects">
+
+    <ul class="filter-list">
+      <li class="filter-item"><button data-filter-btn data-filter="all" class="active">All</button></li>
+      <li class="filter-item"><button data-filter-btn data-filter="system">System</button></li>
+      <li class="filter-item"><button data-filter-btn data-filter="applications">Applications</button></li>
+      <li class="filter-item"><button data-filter-btn data-filter="web development">Web development</button></li>
+    </ul>
+
+    <div class="filter-select-box">
+      <button class="filter-select" data-select>
+        <div class="select-value" data-selecct-value>Select category</div>
+        <div>&#8964;</div>
+      </button>
+      <ul class="select-list" id="selectList">
+        <li class="select-item"><button data-select-item data-filter="all">All</button></li>
+        <li class="select-item"><button data-select-item data-filter="system">System</button></li>
+        <li class="select-item"><button data-select-item data-filter="applications">Applications</button></li>
+        <li class="select-item"><button data-select-item data-filter="web development">Web development</button></li>
+      </ul>
+    </div>
+
+          <ul class="project-list">
+
+             <li class="project-item active" data-filter-item data-category="system">
+        <div class="project-img" onclick="openModal('hris')">
+          <img src="./assets/images/d1.png" alt="Orizon" loading="lazy">
+          <div class="project-img-overlay"><span class="eye-icon">&#128065;</span></div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-title">HRIS SYSTEM</h3>
+          <p class="project-category">Laravel 12, Mysql,</p>
+        </div>
+      </li>
+
+      <li class="project-item active" data-filter-item data-category="web development">
+        <div class="project-img" onclick="openModal('piva-3d')">
+          <img src="./assets/images/w1.png" alt="Orizon" loading="lazy">
+          <div class="project-img-overlay"><span class="eye-icon">&#128065;</span></div>
+        </div>
+        <div class="project-info">
+  <h3 class="project-title">
+    <a href="https://pivas.onrender.com/" target="_blank" rel="noopener noreferrer">
+      Piva Marketing Static Website 3D
+    </a>
+  </h3>
+  <p class="project-category">Html5, Css3, Js, threejs</p>
+</div>
+      </li>
+
+
+       <li class="project-item active" data-filter-item data-category="web development">
+        <div class="project-img" onclick="openModal('piva-agency')">
+          <img src="./assets/images/b1.png" alt="Orizon" loading="lazy">
+          <div class="project-img-overlay"><span class="eye-icon">&#128065;</span></div>
+        </div>
+        <div class="project-info">
+  <h3 class="project-title">
+    <a href="https://piva-agency.onrender.com/" target="_blank" rel="noopener noreferrer">
+      Piva Marketing Website
+    </a>
+  </h3>
+  <p class="project-category">Html5, Css3, Js, threejs</p>
+</div>
+      </li>
+
+      <li class="project-item active" data-filter-item data-category="web development">
+        <div class="project-img" onclick="openModal('adorns')">
+          <img src="./assets/images/c1.png" alt="Orizon" loading="lazy">
+          <div class="project-img-overlay"><span class="eye-icon">&#128065;</span></div>
+        </div>
+        <div class="project-info">
+  <h3 class="project-title">
+    <a href="https://casereadyva.com/" target="_blank" rel="noopener noreferrer">
+      Casereadyva
+    </a>
+  </h3>
+  <p class="project-category">Astro, Laravel 12 , Mysql</p>
+</div>
+      </li>
+
+      <!-- SYSTEM card -->
+      <li class="project-item active" data-filter-item data-category="system">
+        <div class="project-img" onclick="openModal('gis')">
+          <img src="./assets/images/p1.png" alt="Fundo" loading="lazy">
+          <div class="project-img-overlay"><span class="eye-icon">&#128065;</span></div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-title">Geographic Information System for E.B Magalona LGU</h3>
+          <p class="project-category">System</p>
+          <p class="project-category">Node.js , MongoDB, EJS </p>
+        </div>
+      </li>
+
+      <!-- APPLICATIONS card 1 -->
+      <li class="project-item active" data-filter-item data-category="applications">
+        <div class="project-img" onclick="openModal('kargamoto')">
+          <img src="./assets/images/aa.png" alt="Brawlhalla" loading="lazy">
+          <div class="project-img-overlay"><span class="eye-icon">&#128065;</span></div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-title">Kargamoto Angkas For Bacolod City Mobile App</h3>
+          <p class="project-category">Applications</p>
+          <p class="project-category">React Native , Nodejs, MonggoDB,</p>
+        </div>
+      </li>
+
+    </ul>
+  </section>
+</article>
+
+<!-- Gallery Modal -->
+<div class="modal-backdrop hidden" id="modal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3 id="modalTitle">Gallery</h3>
+      <button class="modal-close" onclick="closeModal()">&#x2715;</button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-grid" id="modalGrid"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Zoom View -->
+
+<!-- Zoom View -->
+<div class="zoom-backdrop hidden" id="zoomBackdrop">
+
+    <button class="zoom-close"
+            onclick="closeZoom()">
+        &#x2715;
+    </button>
+
+    <!-- Previous -->
+    <button class="zoom-nav zoom-prev"
+            onclick="previousZoom()"
+            aria-label="Previous image">
+        &#10094;
+    </button>
+
+    <!-- Image -->
+    <div class="zoom-img-wrap" id="zoomWrap"></div>
+
+    <!-- Next -->
+    <button class="zoom-nav zoom-next"
+            onclick="nextZoom()"
+            aria-label="Next image">
+        &#10095;
+    </button>
+
+    <!-- Original caption preserved -->
+    <div class="zoom-caption" id="zoomCaption"></div>
+
+</div>
+
+
+
+      <!--
+        - #BLOG
+      -->

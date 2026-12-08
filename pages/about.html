@@ -1,0 +1,417 @@
+<article class="about  active" data-page="about">
+
+  <style>
+    /* ===== References carousel (Prev / Next) ===== */
+    .ref-carousel { position: relative; }
+
+    .ref-viewport {
+      overflow: hidden;
+      padding: 10px 0 20px;
+    }
+
+    .ref-track {
+      display: flex;
+      gap: 15px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      transition: transform .45s ease;
+      will-change: transform;
+    }
+
+    .ref-item {
+      flex: 0 0 100%;          /* 1 card on small screens */
+      min-width: 0;
+    }
+
+    @media (min-width: 580px) {
+      .ref-item { flex: 0 0 calc((100% - 15px) / 2); }   /* 2 cards on larger screens */
+    }
+
+    .ref-nav {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 4px;
+    }
+
+    .ref-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 18px;
+      font-size: 14px;
+      color: var(--orange-yellow-crayola, hsl(45, 100%, 72%));
+      background: var(--eerie-black-2, hsl(240, 2%, 12%));
+      border: 1px solid var(--jet, hsl(0, 0%, 22%));
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background .2s, opacity .2s;
+    }
+    .ref-btn:hover:not(:disabled) { background: var(--jet, hsl(0, 0%, 22%)); }
+    .ref-btn:disabled { opacity: .4; cursor: not-allowed; }
+  </style>
+
+  <header>
+    <h2 class="h2 article-title">About me</h2>
+  </header>
+
+  <section class="about-text">
+    <p>
+      I specialize in frontend development, crafting dynamic, visually engaging, and highly responsive websites that provide seamless user experiences. With a strong foundation in HTML, CSS, and JavaScript,
+      I focus on building modern web interfaces that are not only aesthetically appealing but also optimized for performance and accessibility.
+    </p>
+
+    <p>
+      My expertise extends to advanced frameworks like REACT, TAILWIND CSS, NEXT.JS, REACT NATIVE, NATIVEWIND, enabling me to create interactive, scalable, and efficient applications. Whether it's designing sleek UI components, implementing smooth animations, or enhancing user interactions, my goal is to develop web solutions that are both functional and innovative. On the back-end, I leverage PHP, LARAVEL, and MySQL to build secure, data-driven,
+      and scalable applications that ensure smooth integration and reliable performance.
+    </p>
+  </section>
+
+
+  <!--
+    - service
+  -->
+  <section class="service">
+
+    <h3 class="h3 service-title">What i'm doing</h3>
+
+    <ul class="service-list">
+
+      <li class="service-item">
+        <div class="service-icon-box">
+          <img src="./assets/images/icon-design.svg" alt="design icon" width="40">
+        </div>
+
+        <div class="service-content-box">
+          <h4 class="h4 service-item-title">Web Developer</h4>
+          <p class="service-item-text">
+            The most modern and high-quality design made at a professional level.
+          </p>
+        </div>
+      </li>
+
+      <li class="service-item">
+        <div class="service-icon-box">
+          <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
+        </div>
+
+        <div class="service-content-box">
+          <h4 class="h4 service-item-title">Full Stack Developer</h4>
+          <p class="service-item-text">
+            High-quality development of systems at the professional level.
+          </p>
+        </div>
+      </li>
+
+      <li class="service-item">
+        <div class="service-icon-box">
+          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"
+               fill="none" stroke="var(--orange-yellow-crayola, hsl(45, 100%, 72%))" stroke-width="1.5"
+               stroke-linecap="round" stroke-linejoin="round" aria-label="data analytics icon">
+            <!-- axes -->
+            <path d="M3 3v18h18"/>
+            <!-- bars -->
+            <rect x="6" y="14" width="3" height="5" rx="0.5"/>
+            <rect x="11" y="11" width="3" height="8" rx="0.5"/>
+            <rect x="16" y="8" width="3" height="11" rx="0.5"/>
+            <!-- trend line -->
+            <polyline points="5 10 10 7 14 9 20 4"/>
+          </svg>
+        </div>
+
+        <div class="service-content-box">
+          <h4 class="h4 service-item-title">Data Analyst</h4>
+          <p class="service-item-text">
+            Collection, consolidation, and tracking of sales and advertising data across multiple platforms, with hourly reporting and performance monitoring.
+          </p>
+        </div>
+      </li>
+
+      <li class="service-item">
+        <div class="service-icon-box">
+          <img src="./assets/images/phone.png" alt="customer service icon" width="40">
+        </div>
+
+        <div class="service-content-box">
+          <h4 class="h4 service-item-title">Customer Service Representative</h4>
+          <p class="service-item-text">
+            I provide professional customer support by assisting clients,
+            resolving inquiries, and delivering excellent service experiences.
+          </p>
+        </div>
+      </li>
+
+    </ul>
+
+  </section>
+
+
+  <!--
+    - references (Prev / Next carousel)
+  -->
+  <section class="testimonials">
+
+    <h3 class="h3 testimonials-title">References</h3>
+
+    <div class="ref-carousel">
+
+      <div class="ref-viewport">
+        <ul class="ref-track" id="refTrack">
+
+          <li class="ref-item">
+            <div class="content-card">
+              <h4 class="h4 testimonials-item-title">Cheryl Mae Valero</h4>
+
+              <div class="testimonials-text"><p>Project Manager</p></div>
+              <div class="testimonials-text"><p>PWRD CALLED CALLING</p></div>
+              <div class="testimonials-text"><p>Cheryl@gmail.com</p></div>
+              <div class="testimonials-text"><p>+63 993 802 9062</p></div>
+            </div>
+          </li>
+
+          <li class="ref-item">
+            <div class="content-card">
+              <h4 class="h4 testimonials-item-title">Ajay Lim</h4>
+
+              <div class="testimonials-text"><p>Senior Lead Developer</p></div>
+              <div class="testimonials-text"><p>Crave Technology Enterprise</p></div>
+              <div class="testimonials-text"><p>lim.albertjohn.c@gmail.com</p></div>
+              <div class="testimonials-text"><p>+63 995 268 1811</p></div>
+            </div>
+          </li>
+
+          <li class="ref-item">
+            <div class="content-card">
+              <h4 class="h4 testimonials-item-title">Angel Pineda</h4>
+
+              <div class="testimonials-text"><p>Legal Recruiter &amp; VA Manager</p></div>
+              <div class="testimonials-text"><p>attorneyassistant</p></div>
+              <div class="testimonials-text"><p>angel.pineda@attorneyassistant.com</p></div>
+              <div class="testimonials-text"><p>+63 965 958 3686</p></div>
+            </div>
+          </li>
+
+        </ul>
+      </div>
+
+      <div class="ref-nav">
+        <button type="button" class="ref-btn" id="refPrev" aria-label="Previous reference">
+          <ion-icon name="chevron-back-outline"></ion-icon> Prev
+        </button>
+        <button type="button" class="ref-btn" id="refNext" aria-label="Next reference">
+          Next <ion-icon name="chevron-forward-outline"></ion-icon>
+        </button>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!--
+    - testimonials modal (kept because the template script expects it)
+  -->
+  <div class="modal-container" data-modal-container>
+
+    <div class="overlay" data-overlay></div>
+
+    <section class="testimonials-modal">
+
+      <button class="modal-close-btn" data-modal-close-btn>
+        <ion-icon name="close-outline"></ion-icon>
+      </button>
+
+      <div class="modal-img-wrapper">
+        <figure class="modal-avatar-box">
+          <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>
+        </figure>
+
+        <img src="./assets/images/icon-quote.svg" alt="quote icon">
+      </div>
+
+      <div class="modal-content">
+
+        <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
+
+        <time datetime="2021-06-14">14 June, 2021</time>
+
+        <div data-modal-text>
+          <p>
+            Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
+            lot of experience
+            and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
+            consectetur adipiscing
+            elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+  </div>
+
+
+  <!--
+    - skills
+  -->
+  <section class="skill">
+    <h3 class="skills-title">My Skills</h3>
+
+    <!-- Tab Buttons -->
+    <div class="sk-tabs">
+      <button class="sk-tab active" onclick="show('lang', this)">
+        <i class="ti ti-code sk-icon" aria-hidden="true"></i>Languages
+      </button>
+      <button class="sk-tab" onclick="show('fw', this)">
+        <i class="ti ti-stack-2 sk-icon" aria-hidden="true"></i>Frameworks
+      </button>
+      <button class="sk-tab" onclick="show('data', this)">
+        <i class="ti ti-database sk-icon" aria-hidden="true"></i>Data &amp; Tools
+      </button>
+      <button class="sk-tab" onclick="show('design', this)">
+        <i class="ti ti-palette sk-icon" aria-hidden="true"></i>Design
+      </button>
+      <button class="sk-tab" onclick="show('tools', this)">
+        <i class="ti ti-settings sk-icon" aria-hidden="true"></i>Tools &amp; Systems
+      </button>
+    </div>
+
+    <!-- Panel: Programming Languages -->
+    <div id="lang" class="sk-panel active">
+      <div class="sk-grid">
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">JavaScript</span><span class="sk-pct">85%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:85%"></div></div>
+        </div>
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">HTML5</span><span class="sk-pct">95%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:95%"></div></div>
+        </div>
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">CSS3</span><span class="sk-pct">95%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:95%"></div></div>
+        </div>
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">C++</span><span class="sk-pct">65%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:65%"></div></div>
+        </div>
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">Python</span><span class="sk-pct">70%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:70%"></div></div>
+        </div>
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">Php</span><span class="sk-pct">90%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:90%"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel: Frameworks & Technologies -->
+    <div id="fw" class="sk-panel">
+      <div class="sk-grid">
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">React</span><span class="sk-pct">80%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:80%"></div></div>
+        </div>
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">React Native</span><span class="sk-pct">90%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:90%"></div></div>
+        </div>
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">Tailwind CSS</span><span class="sk-pct">95%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:95%"></div></div>
+        </div>
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">Next.js</span><span class="sk-pct">75%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:75%"></div></div>
+        </div>
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">Laravel 12</span><span class="sk-pct">90%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:90%"></div></div>
+        </div>
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">Expo</span><span class="sk-pct">95%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:95%"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel: Data & Tools -->
+    <div id="data" class="sk-panel">
+      <div class="sk-grid">
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">MySQL</span><span class="sk-pct">95%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:95%"></div></div>
+        </div>
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">MongoDB</span><span class="sk-pct">75%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:75%"></div></div>
+        </div>
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">Git</span><span class="sk-pct">90%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:90%"></div></div>
+        </div>
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">Github</span><span class="sk-pct">90%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:90%"></div></div>
+        </div>
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">Tableau</span><span class="sk-pct">70%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:70%"></div></div>
+        </div>
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">Microsoft Excel</span><span class="sk-pct">80%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:80%"></div></div>
+        </div>
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">Google Colab</span><span class="sk-pct">80%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:80%"></div></div>
+        </div>
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">Microsoft Word</span><span class="sk-pct">85%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:85%"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel: Design Tools -->
+    <div id="design" class="sk-panel">
+      <div class="sk-grid">
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">Figma</span><span class="sk-pct">80%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:80%"></div></div>
+        </div>
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">Canva</span><span class="sk-pct">85%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:85%"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel: Tools & Systems -->
+    <div id="tools" class="sk-panel">
+      <div class="sk-grid">
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">CRM Tools</span><span class="sk-pct">95%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:95%"></div></div>
+        </div>
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">Ticketing Systems</span><span class="sk-pct">95%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:95%"></div></div>
+        </div>
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">Google Workspace</span><span class="sk-pct">95%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:95%"></div></div>
+        </div>
+        <div class="sk-item">
+          <div class="sk-row"><span class="sk-name">Zoho Mail</span><span class="sk-pct">95%</span></div>
+          <div class="sk-track"><div class="sk-fill" style="width:95%"></div></div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+</article>

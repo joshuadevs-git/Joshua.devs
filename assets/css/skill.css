@@ -1,0 +1,102 @@
+ .sk-tabs {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 1.25rem;
+    }
+
+    .sk-tab {
+      padding: 6px 14px;
+      border-radius: 8px;
+      border: 1px solid #666161;
+      background: transparent;
+      font-size: 13px;
+      font-weight: 400;
+      color: #666;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .sk-tab:hover {
+      background: #f3f3f3;
+      color: #111;
+    }
+
+    .sk-tab.active {
+      background: #111;
+      color: #fff;
+      border-color: #111;
+      font-weight: 500;
+    }
+
+    /* ── Panels ── */
+    .sk-panel {
+      display: none;
+    }
+
+    .sk-panel.active {
+      display: block;
+    }
+
+    /* ── Grid ── */
+    .sk-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 10px;
+    }
+
+    /* ── Skill card ── */
+    .sk-item {
+      background: #201f1f;
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .sk-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .sk-name {
+      font-size: 13px;
+      font-weight: 500;
+      color: #fcf7f7;
+    }
+
+    .sk-pct {
+      font-size: 12px;
+      color: #888;
+    }
+
+    /* ── Progress bar ── */
+    .sk-track {
+      background: #f0f0f0;
+      border-radius: 99px;
+      height: 5px;
+      overflow: hidden;
+    }
+
+    .sk-fill {
+      height: 100%;
+      border-radius: 99px;
+      background: #faff65;
+      transition: width 0.4s ease;
+    }
+
+    /* ── Icon ── */
+    .sk-icon {
+      font-size: 15px;
+      margin-right: 6px;
+      vertical-align: -2px;
+    }
+
+    /* ── Section title ── */
+    .skills-title {
+      margin-bottom: 1rem;
+      font-size: 18px;
+      font-weight: 500;
+      color: #f0f0f0;
+    }
+    

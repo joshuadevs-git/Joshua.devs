@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Skills Section</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css"/>
+  <style>
+    /* ── Tab buttons ── */
+    .sk-tabs {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 1.25rem;
+    }
+
+    .sk-tab {
+      padding: 6px 14px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      background: transparent;
+      font-size: 13px;
+      font-weight: 400;
+      color: #666;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .sk-tab:hover {
+      background: #f3f3f3;
+      color: #111;
+    }
+
+    .sk-tab.active {
+      background: #111;
+      color: #fff;
+      border-color: #111;
+      font-weight: 500;
+    }
+
+    /* ── Panels ── */
+    .sk-panel {
+      display: none;
+    }
+
+    .sk-panel.active {
+      display: block;
+    }
+
+    /* ── Grid ── */
+    .sk-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 10px;
+    }
+
+    /* ── Skill card ── */
+    .sk-item {
+      background: #fff;
+      border: 1px solid #e5e5e5;
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .sk-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .sk-name {
+      font-size: 13px;
+      font-weight: 500;
+      color: #111;
+    }
+
+    .sk-pct {
+      font-size: 12px;
+      color: #888;
+    }
+
+    /* ── Progress bar ── */
+    .sk-track {
+      background: #f0f0f0;
+      border-radius: 99px;
+      height: 5px;
+      overflow: hidden;
+    }
+
+    .sk-fill {
+      height: 100%;
+      border-radius: 99px;
+      background: #111;
+      transition: width 0.4s ease;
+    }
+
+    /* ── Icon ── */
+    .sk-icon {
+      font-size: 15px;
+      margin-right: 6px;
+      vertical-align: -2px;
+    }
+
+    /* ── Section title ── */
+    .skills-title {
+      margin-bottom: 1rem;
+      font-size: 18px;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+
+<section class="skill">
+  <h3 class="skills-title">My skills</h3>
+
+  <!-- Tab Buttons -->
+  <div class="sk-tabs">
+    <button class="sk-tab active" onclick="show('lang', this)">
+      <i class="ti ti-code sk-icon" aria-hidden="true"></i>Languages
+    </button>
+    <button class="sk-tab" onclick="show('fw', this)">
+      <i class="ti ti-stack-2 sk-icon" aria-hidden="true"></i>Frameworks
+    </button>
+    <button class="sk-tab" onclick="show('data', this)">
+      <i class="ti ti-database sk-icon" aria-hidden="true"></i>Data &amp; Tools
+    </button>
+    <button class="sk-tab" onclick="show('design', this)">
+      <i class="ti ti-palette sk-icon" aria-hidden="true"></i>Design
+    </button>
+    <button class="sk-tab" onclick="show('tools', this)">
+      <i class="ti ti-settings sk-icon" aria-hidden="true"></i>Tools &amp; Systems
+    </button>
+  </div>
+
+  <!-- Panel: Programming Languages -->
+  <div id="lang" class="sk-panel active">
+    <div class="sk-grid">
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">JavaScript</span><span class="sk-pct">85%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:85%"></div></div>
+      </div>
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">HTML5</span><span class="sk-pct">90%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:90%"></div></div>
+      </div>
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">CSS3</span><span class="sk-pct">80%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:80%"></div></div>
+      </div>
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">C++</span><span class="sk-pct">65%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:65%"></div></div>
+      </div>
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">Python</span><span class="sk-pct">70%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:70%"></div></div>
+      </div>
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">PHP</span><span class="sk-pct">90%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:90%"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel: Frameworks & Technologies -->
+  <div id="fw" class="sk-panel">
+    <div class="sk-grid">
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">React</span><span class="sk-pct">80%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:80%"></div></div>
+      </div>
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">React Native</span><span class="sk-pct">75%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:75%"></div></div>
+      </div>
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">Tailwind CSS</span><span class="sk-pct">85%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:85%"></div></div>
+      </div>
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">Next.js</span><span class="sk-pct">75%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:75%"></div></div>
+      </div>
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">Laravel</span><span class="sk-pct">90%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:90%"></div></div>
+      </div>
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">Expo</span><span class="sk-pct">90%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:90%"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel: Data & Tools -->
+  <div id="data" class="sk-panel">
+    <div class="sk-grid">
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">MySQL</span><span class="sk-pct">85%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:85%"></div></div>
+      </div>
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">MongoDB</span><span class="sk-pct">75%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:75%"></div></div>
+      </div>
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">Git</span><span class="sk-pct">90%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:90%"></div></div>
+      </div>
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">Github</span><span class="sk-pct">90%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:90%"></div></div>
+      </div>
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">Tableau</span><span class="sk-pct">70%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:70%"></div></div>
+      </div>
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">Microsoft Excel</span><span class="sk-pct">80%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:80%"></div></div>
+      </div>
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">Google Colab</span><span class="sk-pct">75%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:75%"></div></div>
+      </div>
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">Microsoft Word</span><span class="sk-pct">85%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:85%"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel: Design Tools -->
+  <div id="design" class="sk-panel">
+    <div class="sk-grid">
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">Figma</span><span class="sk-pct">80%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:80%"></div></div>
+      </div>
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">Canva</span><span class="sk-pct">85%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:85%"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel: Tools & Systems -->
+  <div id="tools" class="sk-panel">
+    <div class="sk-grid">
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">CRM Tools</span><span class="sk-pct">80%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:80%"></div></div>
+      </div>
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">Ticketing Systems</span><span class="sk-pct">80%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:80%"></div></div>
+      </div>
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">Google Workspace</span><span class="sk-pct">85%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:85%"></div></div>
+      </div>
+      <div class="sk-item">
+        <div class="sk-row"><span class="sk-name">Zoho Mail</span><span class="sk-pct">80%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:80%"></div></div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<script>
+  function show(id, btn) {
+    document.querySelectorAll('.sk-panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.sk-tab').forEach(t => t.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    btn.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
