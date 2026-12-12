@@ -44,6 +44,13 @@ const categories = {
         ]
     },
 
+    'remover': {
+        label: 'Vocal Remover',
+        images: [
+            { name: '3D Website Preview', src: './assets/images/prem.png' }
+        ]
+    },
+
     'piva-agency': {
         label: 'Piva Marketing Website',
         images: [
