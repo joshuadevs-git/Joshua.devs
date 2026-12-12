@@ -47,14 +47,16 @@ const categories = {
     'remover': {
         label: 'Vocal Remover',
         images: [
-            { name: '3D Website Preview', src: './assets/images/prem.png' }
+            { name: '3D Website Preview', src: './assets/images/AIudio.png' }
         ]
     },
 
     'machine-learning': {
     label: 'Machine Learning Project',
     images: [
-        { name: 'Machine Learning Project Preview', src: './assets/images/ml.png' }
+        { name: 'Machine Learning Project Preview', src: './assets/images/m1.png' },
+        { name: 'Machine Learning Project Preview', src: './assets/images/m2.png' },
+        { name: 'Machine Learning Project Preview', src: './assets/images/m3.png' }
     ]
 },
 
