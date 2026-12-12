@@ -70,7 +70,7 @@ const categories = {
     adorns: {
         label: 'Adorns Website',
         images: [
-            { name: 'Adorns Website Preview', src: './assets/images/b2.png' }
+            { name: 'Adorns Website Preview', src: './assets/images/h2.png' }
         ]
     },
 
