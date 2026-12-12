@@ -29,6 +29,14 @@ const categories = {
         ]
     },
 
+
+    pos: {
+        label: 'POS System',
+        images: [
+            { name: 'Dashboard', src: './assets/images/pos.png' },
+        ]
+    },
+
     'piva-3d': {
         label: 'Piva Marketing Static Website 3D',
         images: [
