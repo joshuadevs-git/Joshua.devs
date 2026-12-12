@@ -51,6 +51,13 @@ const categories = {
         ]
     },
 
+    'machine-learning': {
+    label: 'Machine Learning Project',
+    images: [
+        { name: 'Machine Learning Project Preview', src: './assets/images/ml.png' }
+    ]
+},
+
     'piva-agency': {
         label: 'Piva Marketing Website',
         images: [

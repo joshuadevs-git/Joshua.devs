@@ -6,25 +6,50 @@
 
        <section class="projects">
 
-    <ul class="filter-list">
-      <li class="filter-item"><button data-filter-btn data-filter="all" class="active">All</button></li>
-      <li class="filter-item"><button data-filter-btn data-filter="system">System</button></li>
-      <li class="filter-item"><button data-filter-btn data-filter="applications">Applications</button></li>
-      <li class="filter-item"><button data-filter-btn data-filter="web development">Web development</button></li>
-    </ul>
+    
+<ul class="filter-list">
+  <li class="filter-item">
+    <button data-filter-btn data-filter="all" class="active">All</button>
+  </li>
+  <li class="filter-item">
+    <button data-filter-btn data-filter="system">System</button>
+  </li>
+  <li class="filter-item">
+    <button data-filter-btn data-filter="applications">Applications</button>
+  </li>
+  <li class="filter-item">
+    <button data-filter-btn data-filter="web development">Web development</button>
+  </li>
+  <li class="filter-item">
+    <button data-filter-btn data-filter="machine learning">Machine Learning</button>
+  </li>
+</ul>
 
-    <div class="filter-select-box">
-      <button class="filter-select" data-select>
-        <div class="select-value" data-selecct-value>Select category</div>
-        <div>&#8964;</div>
-      </button>
-      <ul class="select-list" id="selectList">
-        <li class="select-item"><button data-select-item data-filter="all">All</button></li>
-        <li class="select-item"><button data-select-item data-filter="system">System</button></li>
-        <li class="select-item"><button data-select-item data-filter="applications">Applications</button></li>
-        <li class="select-item"><button data-select-item data-filter="web development">Web development</button></li>
-      </ul>
-    </div>
+<div class="filter-select-box">
+  <button class="filter-select" data-select>
+    <div class="select-value" data-selecct-value>Select category</div>
+    <div>&#8964;</div>
+  </button>
+
+  <ul class="select-list" id="selectList">
+    <li class="select-item">
+      <button data-select-item data-filter="all">All</button>
+    </li>
+    <li class="select-item">
+      <button data-select-item data-filter="system">System</button>
+    </li>
+    <li class="select-item">
+      <button data-select-item data-filter="applications">Applications</button>
+    </li>
+    <li class="select-item">
+      <button data-select-item data-filter="web development">Web development</button>
+    </li>
+    <li class="select-item">
+      <button data-select-item data-filter="machine learning">Machine Learning</button>
+    </li>
+  </ul>
+</div>
+
 
           <ul class="project-list">
 
@@ -47,12 +72,36 @@
         <div class="project-info">
   <h3 class="project-title">
     <a href="https://pos.cravetechsolutions.com/pos/login" target="_blank" rel="noopener noreferrer">
-      Piva Marketing Website
+      Crave POS System
     </a>
   </h3>
   <p class="project-category">Laravel 12, Inertia, MongoDB</p>
 </div>
       </li>
+
+
+      
+<li class="project-item active"
+    data-filter-item
+    data-category="machine learning">
+
+    <div class="project-img" onclick="openModal('machine-learning')">
+        <img src="./assets/images/ml.png"
+             alt="Machine Learning Project"
+             loading="lazy">
+
+        <div class="project-img-overlay">
+            <span class="eye-icon">&#128065;</span>
+        </div>
+    </div>
+
+    <div class="project-info">
+        <h3 class="project-title">Machine Learning Project</h3>
+        <p class="project-category">Machine Learning</p>
+    </div>
+
+</li>
+
 
       <li class="project-item active" data-filter-item data-category="web development">
         <div class="project-img" onclick="openModal('piva-3d')">
