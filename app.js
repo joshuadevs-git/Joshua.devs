@@ -40,7 +40,7 @@ const categories = {
     regis: {
         label: 'CHMSU Enrollment System',
         images: [
-            { name: 'Dashboard', src: './assets/images/chmsu1.png' },
+            { name: 'Dashboard', src: './assets/images/chmsu1.jpg' },
         ]
     },
 
