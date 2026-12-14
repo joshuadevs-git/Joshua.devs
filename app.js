@@ -37,6 +37,13 @@ const categories = {
         ]
     },
 
+    regis: {
+        label: 'CHMSU Enrollment System',
+        images: [
+            { name: 'Dashboard', src: './assets/images/chmsu1.png' },
+        ]
+    },
+
     'piva-3d': {
         label: 'Piva Marketing Static Website 3D',
         images: [
