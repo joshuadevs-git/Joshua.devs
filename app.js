@@ -54,7 +54,7 @@ const categories = {
     'remover': {
         label: 'Vocal Remover',
         images: [
-            { name: '3D Website Preview', src: './assets/images/AIudio.png' }
+            { name: '3D Website Preview', src: './assets/images/ai.png' }
         ]
     },
 
